@@ -1,0 +1,4 @@
+# Diese Datei ist nur eine Vorlage.
+# In Android Studio liegt deine echte local.properties lokal bei dir.
+# Dort bitte sdk.dir automatisch von Android Studio lassen und darunter ergänzen:
+SERPAPI_KEY=dein_serpapi_key_hier
